@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домашняя страница.md",
+                "file": "ArrayOptFind - лямбда-выражение.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Домашняя страница"
+              "title": "ArrayOptFind - лямбда-выражение"
             }
           }
         ]
@@ -204,8 +204,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "ArrayOptFind - лямбда-выражение.md",
     "Домашняя страница.md",
+    "XQueryExpr.md",
+    "ArrayOptFind - лямбда-выражение.md",
     "DeleteDoc() - удаление объекта по ID.md",
     "Психология дружбы. Эссе.md",
     "Критерии дружбы.md",
@@ -216,7 +217,6 @@
     "Примеры выборок на которые ориентироваться при разработке и рефакторинге.md",
     "Диалог мужа и жены.md",
     "Видимость полей в BS.md",
-    "XQueryExpr.md",
     "Заметки для работы.md",
     "Как вывести название статуса, типа и т.п..md",
     "sObjectIDs.md",
