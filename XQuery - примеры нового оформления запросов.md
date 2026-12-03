@@ -5,5 +5,5 @@ tags:
 ---
 ```sql
 // представление ID
-`for $elem in repositoriums where $elem/parent_object_id =  ${XQueryLiteral(elem.id, TypeInteger)} return $elem/id`
+`for $elem in repositoriums where $elem/parent_object_id =  ${XQueryLiteral(<ID элемента>, TypeInteger)} return $elem/id`
 ```
