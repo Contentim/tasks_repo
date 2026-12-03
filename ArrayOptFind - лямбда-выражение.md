@@ -4,10 +4,10 @@ tags:
   - решения
 ---
 ```js
-БЫЛО
+// БЫЛО
 is_std: ArrayOptFind(arrStandartCodeLibs, "This=='" + oLibAccess.library_code + "'") != undefined
 
-СТАЛО
+// СТАЛО
 is_std: ArrayOptFind(arrStandartCodeLibs, (e) => {return e == oLibAccess.library_code}) != undefined
                         
 ```
