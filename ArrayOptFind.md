@@ -3,7 +3,7 @@ tags:
   - websoft
   - решения
 ---
-```
+```js
 БЫЛО
 is_std: ArrayOptFind(arrStandartCodeLibs, "This=='" + oLibAccess.library_code + "'") != undefined
 
