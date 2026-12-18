@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "XQuery - примеры нового оформления запросов.md",
+                "file": "Домашняя страница.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "XQuery - примеры нового оформления запросов"
+              "title": "Домашняя страница"
             }
           }
         ]
@@ -204,8 +204,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Домашняя страница.md",
     "XQuery - примеры нового оформления запросов.md",
+    "Домашняя страница.md",
     "ArrayOptFind - лямбда-выражение.md",
     "XQueryExpr.md",
     "DeleteDoc() - удаление объекта по ID.md",
