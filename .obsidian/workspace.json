@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CollectionParams - проверка.md",
+                "file": "Домашняя страница.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CollectionParams - проверка"
+              "title": "Домашняя страница"
             }
           }
         ]
@@ -204,9 +204,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "CollectionParams - проверка.md",
     "Домашняя страница.md",
     "Модальные окна для BS.md",
-    "CollectionParams - проверка.md",
     "XQuery - примеры нового оформления запросов.md",
     "ArrayOptFind - лямбда-выражение.md",
     "XQueryExpr.md",
