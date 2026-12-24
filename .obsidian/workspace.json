@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DeleteDoc() - удаление объекта по ID.md",
+                "file": "Домашняя страница.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DeleteDoc() - удаление объекта по ID"
+              "title": "Домашняя страница"
             }
           },
           {
@@ -219,9 +219,9 @@
   },
   "active": "a85a7cef2ebbba00",
   "lastOpenFiles": [
+    "Домашняя страница.md",
     "Клеймы.md",
     "DeleteDoc() - удаление объекта по ID.md",
-    "Домашняя страница.md",
     "CollectionParams - проверка.md",
     "Модальные окна для BS.md",
     "XQuery - примеры нового оформления запросов.md",
